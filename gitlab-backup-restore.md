@@ -14,12 +14,14 @@
 `gitlab-ctl stop puma` <br>
 `gitlab-ctl stop sidekiq` <br>
 `gitlab-ctl status` <br>
-3. 還原 <br> 
+### 3. 還原 <br> 
 `gitlab-backup restore BACKUP=1704810663_2024_01_09_16.5.1` <br>
-4. 重新載入設定檔並確認 gitlab <br>
+### 4. 重新載入設定檔並確認 gitlab <br>
 `gitlab-ctl restart` <br>
 `gitlab-rake gitlab:check SANITIZE=true` <br>
 `gitlab-rake gitlab:artifacts:check` <br>
 `gitlab-rake gitlab:lfs:check` <br>
 `gitlab-rake gitlab:uploads:check` <br>
+### 5. 重啟 gitlab 服務 <br>
+`docker restart gitlab`
 
