@@ -9,7 +9,7 @@
 ## Restore
 ### 1. 到外層確認以下路徑是否存在，沒有的話建立起來 <br>
 `cd  /srv/gitlab/data/backups/`<br>
-### 2. 進到 container(gitlab)裡，暫停DB相關連線服務，確認只關掉上述服務 <br>
+### 2. 進到 container(gitlab) 裡，暫停 DB 相關連線服務，確認只關掉上述服務 <br>
 `docker exec -it gitlab bash` <br>
 `gitlab-ctl stop puma` <br>
 `gitlab-ctl stop sidekiq` <br>
